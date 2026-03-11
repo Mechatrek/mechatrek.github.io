@@ -1,2 +1,3 @@
-# mechatrek.github.io
-All about Robotics!
+# Mechatrek website
+
+The Book of the Machine.
